@@ -2,7 +2,7 @@
 
 💼 I'm a Java developer focused on internal, performance, and Minecraft (protocol, registry system, utility tools).
 
-🧠 Feel free to reach out if you have questions about anything related!
+🧠 Feel free to reach out for anything related!
 
 🌱 Currently exploring Java, C, and Assembly to broaden my programming skills.
 
